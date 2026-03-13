@@ -13,9 +13,9 @@
     
     --border-color: rgba(0, 0, 0, 0.08);
 
-    --glass-bg: rgba(255, 255, 255, 0.75);
-    --glass-border: rgba(0, 0, 0, 0.06);
-    --glass-shadow: rgba(0,0,0,0.04);
+    --glass-bg: rgba(255, 255, 255, 0.85); /* Slightly more opaque */
+    --glass-border: rgba(0, 0, 0, 0.08);
+    --glass-shadow: rgba(0,0,0,0.06);
     
     --glass-hover-bg: rgba(255, 255, 255, 0.9);
     --glass-hover-border: rgba(0, 0, 0, 0.1);
@@ -57,9 +57,9 @@
     --glass-border: rgba(255, 255, 255, 0.05);
     --glass-shadow: rgba(0,0,0,0.2);
     
-    --glass-hover-bg: rgba(255, 255, 255, 0.08);
-    --glass-hover-border: rgba(255, 255, 255, 0.15);
-    --glass-hover-shadow: rgba(0,0,0,0.5);
+    --glass-hover-bg: rgba(255, 255, 255, 0.12);
+    --glass-hover-border: rgba(255, 255, 255, 0.2);
+    --glass-hover-shadow: rgba(0,0,0,0.6);
     
     --glass-heavy-bg: rgba(0, 0, 0, 0.75);
     --glass-heavy-shadow: rgba(0,0,0,0.4);
@@ -320,10 +320,14 @@ h1, h2, h3, h4, h5, h6 {
 .video-overlay-bright {
     position: absolute;
     top: 0; left: 0; width: 100%; height: 100%;
-    /* Soft vignette to push text readability while keeping center bright for 3D */
-    background: radial-gradient(ellipse at center, var(--overlay-center) 40%, var(--overlay-edge) 100%);
+    /* Refined linear gradient for photography contrast: darkens edges slightly to frame the text */
+    background: linear-gradient(to bottom, rgba(252,252,252,0.95), rgba(252,252,252,0.2) 20%, rgba(252,252,252,0.2) 80%, rgba(252,252,252,0.95));
     z-index: 1;
     pointer-events: none;
+}
+
+[data-theme="dark"] .video-overlay-bright {
+    background: linear-gradient(to bottom, var(--bg-main), rgba(6,6,8,0.3) 20%, rgba(6,6,8,0.3) 80%, var(--bg-main));
 }
 
 .relative-section {
@@ -341,14 +345,14 @@ h1, h2, h3, h4, h5, h6 {
     /* Content after bg-image-layer already has relative-z */
 }
 
-/* Universal text protection for sections with background images */
+/* Universal text protection: Large soft shadow buffer */
 .system-section .relative-z,
 .focus-section .relative-z,
 .about-section .relative-z,
 .process-section .relative-z,
 .credibility-section .relative-z,
 .cta .relative-z {
-    text-shadow: 0 1px 3px rgba(255,255,255,0.7), 0 0 20px rgba(255,255,255,0.4);
+    text-shadow: 0 0 30px rgba(255,255,255,0.8), 0 0 10px rgba(255,255,255,0.5);
 }
 
 [data-theme="dark"] .system-section .relative-z,
@@ -357,16 +361,17 @@ h1, h2, h3, h4, h5, h6 {
 [data-theme="dark"] .process-section .relative-z,
 [data-theme="dark"] .credibility-section .relative-z,
 [data-theme="dark"] .cta .relative-z {
-    text-shadow: 0 1px 4px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.5);
+    text-shadow: 0 0 30px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.9);
 }
 
-/* Section header text: extra strong contrast */
+/* Extra bold contrast for headers */
 .relative-section .section-header h2 {
-    text-shadow: 0 2px 8px rgba(255,255,255,0.8), 0 0 40px rgba(255,255,255,0.3);
+    text-shadow: 0 0 40px rgba(252,252,252,1), 0 0 20px rgba(252,252,252,0.8), 2px 2px 10px rgba(252,252,252,0.5);
+    letter-spacing: -0.01em;
 }
 
 [data-theme="dark"] .relative-section .section-header h2 {
-    text-shadow: 0 2px 8px rgba(0,0,0,0.95), 0 0 40px rgba(0,0,0,0.5);
+    text-shadow: 0 0 40px rgba(0,0,0,1), 0 0 20px rgba(0,0,0,0.9), 2px 4px 15px rgba(0,0,0,1);
 }
 
 /* Glass panels sitting on images need stronger backdrop */
@@ -1278,16 +1283,16 @@ body.menu-open {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    opacity: 0.25; /* Reduced from 0.35 for better text contrast */
+    opacity: 0.2; /* Further reduced for maximum text pop */
     transition: filter 0.8s ease, opacity 0.8s ease;
     image-rendering: -webkit-optimize-contrast;
     will-change: transform;
-    filter: contrast(1.1) saturate(1.05);
+    filter: contrast(1.1) saturate(1) brightness(0.9); /* Subtly darker base for light mode */
 }
 
 [data-theme="dark"] .bg-image-layer {
-    opacity: 0.15; /* Subtle in dark mode for maximum text readability */
-    filter: brightness(0.2) contrast(1.2) saturate(1.1);
+    opacity: 0.12; /* Even more subtle in dark mode */
+    filter: brightness(0.15) contrast(1.25) saturate(1.1);
 }
 
 /* === COMPREHENSIVE MOBILE RESPONSIVE === */
