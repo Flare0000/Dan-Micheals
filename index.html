@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan & Michaels | AI-Powered Real Estate Lead Generation</title>
+    <meta name="description" content="A premium digital growth studio specializing in AI-powered lead generation systems for real estate firms.">
+    
+    <!-- Google Fonts: Elegant Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar hidden-onload">
+        <a href="#" class="logo-link">
+            <img src="logo.png" alt="Dan & Michaels Logo" class="brand-logo">
+        </a>
+        <div class="nav-links">
+            <a href="#system">The System</a>
+            <a href="#focus">Industries</a>
+            <a href="#about">About</a>
+            <a href="#process">Process</a>
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#contact" class="nav-btn">Start Evolving</a>
+            </div>
+        </div>
+        <!-- Hamburger button (mobile only) -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile full-screen menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-inner">
+            <nav class="mobile-nav">
+                <a href="#system" class="mobile-link">The System</a>
+                <a href="#focus" class="mobile-link">Industries</a>
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#process" class="mobile-link">Process</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary mobile-cta">Begin Your Project</a>
+            <div class="mobile-footer">
+                <p>Dan &amp; Michaels</p>
+                <span>Nairobi, Kenya</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero relative-section" id="hero">
+        <div class="canvas-container" id="canvas-hero"></div>
+        <div class="video-overlay-bright"></div>
+        
+        <div class="hero-content relative-z">
+            <h1 class="bold-headline reveal-text">AI-Powered<br><span class="italic-serif">Lead Systems</span><br>for Real Estate</h1>
+            <p class="hero-sub reveal-text delay-1">We design intelligent SEO strategies, automation systems, and high-performance websites that help real estate firms capture more buyers, sellers, and investors online.</p>
+            <div class="hero-actions reveal-text delay-2">
+                <a href="#contact" class="btn btn-primary">Get Your Free Lead Audit</a>
+                <a href="#system" class="btn btn-secondary">Explore Our System</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator reveal-text delay-3 relative-z">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- System Section -->
+    <section class="system-section section-padding relative-section" id="system">
+        <div class="bg-image-layer" style="background-image: url('hq_bg1.jpg');"></div>
+        <div class="video-overlay-bright"></div>
+        <div class="container relative-z">
+            <div class="section-header fade-up">
+                <span class="tech-accent">01. Intelligent Infrastructure</span>
+                <h2>The AI Real Estate<br><span class="italic-serif">Lead Engine</span></h2>
+                <p>A complete digital system designed to attract, capture, and convert real estate inquiries automatically.</p>
+            </div>
+            
+            <div class="system-grid">
+                <div class="system-card fade-up glass-panel">
+                    <h3>High-Performance Property Website</h3>
+                    <p>Elegant websites designed to showcase listings and convert visitors into serious inquiries.</p>
+                </div>
+                <div class="system-card fade-up glass-panel" style="transition-delay: 0.1s;">
+                    <h3>Real Estate SEO Strategy</h3>
+                    <p>Location-driven search optimization designed to rank your properties and services for high-intent buyers and sellers.</p>
+                </div>
+                <div class="system-card fade-up glass-panel" style="transition-delay: 0.2s;">
+                    <h3>AI Lead Capture Assistant</h3>
+                    <p>An intelligent AI system that instantly responds to inquiries and qualifies potential buyers.</p>
+                </div>
+                <div class="system-card fade-up glass-panel" style="transition-delay: 0.3s;">
+                    <h3>Automated Follow-Up System</h3>
+                    <p>Automated messaging workflows that nurture prospects until they are ready to engage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Estate Focus Section -->
+    <section class="focus-section section-padding relative-section" id="focus">
+        <div class="bg-image-layer" style="background-image: url('hq_bg2.jpg');"></div>
+        <div class="container relative-z fade-up text-center">
+            <div class="align-center" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
+                <div class="feature-text">
+                    <span class="tech-accent">02. Industry Expertise</span>
+                    <h2>Built for the <br><span class="italic-serif">Real Estate Industry</span></h2>
+                    <p style="text-align: center; margin-bottom: 2rem;">Our systems are designed specifically for businesses that depend on consistent real estate inquiries and digital visibility.</p>
+                    
+                    <ul class="industry-list" style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 1rem; text-align: left;">
+                        <li>Real Estate Agencies</li>
+                        <li>Property Developers</li>
+                        <li>Luxury Property Brands</li>
+                        <li>Real Estate Investment Firms</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 3rem;">Get Your Free Lead Audit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding relative-section" id="about">
+        <div class="bg-image-layer" style="background-image: url('hq_bg3.jpg');"></div>
+        <div class="container relative-z">
+            <div class="section-header fade-up">
+                <span class="tech-accent">03. Our Philosophy</span>
+                <h2>Precision. Intelligence.<br><span class="italic-serif">Growth.</span></h2>
+                <p>Dan & Michaels is a digital growth studio focused on helping real estate firms thrive in an increasingly digital market.</p>
+            </div>
+            
+            <div class="about-content fade-up">
+                <p>By combining advanced SEO architecture, intelligent automation, and refined web design, we build systems that consistently attract and convert property inquiries.</p>
+                <p>Our philosophy is simple: digital growth should be engineered with precision and executed with elegance.</p>
+            </div>
+
+            <div class="quote-container fade-up" style="margin-top: 4rem;">
+                <svg class="quote-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                </svg>
+                <blockquote class="quote-text">
+                    "Real estate success increasingly begins online. Our mission is to build intelligent digital systems that help real estate firms capture opportunity and dominate their market."
+                </blockquote>
+                <div class="quote-author">
+                    <div class="author-name">Dan & Michaels</div>
+                    <div class="author-title">Founders</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section section-padding relative-section" id="process">
+        <div class="bg-image-layer" style="background-image: url('hq_bg4.jpg');"></div>
+        <div class="container relative-z">
+            <div class="section-header fade-up">
+                <span class="tech-accent">04. Our Methodology</span>
+                <h2>Our <span class="italic-serif">Process</span></h2>
+                <p>A systematic, engineered approach to building your digital moat.</p>
+            </div>
+            
+            <div class="process-grid">
+                <div class="process-step glass-panel fade-up">
+                    <div class="process-number">01</div>
+                    <h3 class="process-title">Discovery</h3>
+                    <p class="process-desc">Understanding your market, audience, and competitors.</p>
+                </div>
+                
+                <div class="process-step glass-panel fade-up" style="transition-delay: 0.1s;">
+                    <div class="process-number">02</div>
+                    <h3 class="process-title">Strategy</h3>
+                    <p class="process-desc">Designing a tailored lead generation system.</p>
+                </div>
+                
+                <div class="process-step glass-panel fade-up" style="transition-delay: 0.2s;">
+                    <div class="process-number">03</div>
+                    <h3 class="process-title">Build</h3>
+                    <p class="process-desc">Developing websites, SEO architecture, and AI automation.</p>
+                </div>
+                
+                <div class="process-step glass-panel fade-up" style="transition-delay: 0.3s;">
+                    <div class="process-number">04</div>
+                    <h3 class="process-title">Growth</h3>
+                    <p class="process-desc">Continuous optimization and reporting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founding Client Program Section -->
+    <section class="credibility-section section-padding relative-section" id="partnerships">
+        <div class="bg-image-layer" style="background-image: url('hq_bg5.jpg');"></div>
+        <div class="container relative-z fade-up">
+            <div class="credibility-content">
+                <div class="credibility-text">
+                    <span class="tech-accent">05. Exclusive Access</span>
+                    <h2>Founding Client<br><span class="italic-serif">Program</span></h2>
+                    <p>We are currently partnering with a limited number of real estate firms to implement our AI-powered lead generation systems.</p>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Apply for a Free Lead Audit</a>
+                </div>
+                
+                <div class="credibility-features">
+                    <div class="cred-feature glass-panel">
+                        <svg class="cred-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <h4 class="cred-feature-title">Direct Founder Collaboration</h4>
+                        <p class="cred-feature-desc">Work directly with the founders for tailored strategies.</p>
+                    </div>
+                    
+                    <div class="cred-feature glass-panel">
+                        <svg class="cred-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        <h4 class="cred-feature-title">Bespoke Digital Strategy</h4>
+                        <p class="cred-feature-desc">Built around your local market and exact demographic.</p>
+                    </div>
+                    
+                    <div class="cred-feature glass-panel">
+                        <svg class="cred-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zm0 22l-10-5V9l10 5 10-5v10l-10 5z"></path></svg>
+                        <h4 class="cred-feature-title">AI Automation Systems</h4>
+                        <p class="cred-feature-desc">Intelligent lead capture and automated follow-ups.</p>
+                    </div>
+                    
+                    <div class="cred-feature glass-panel">
+                        <svg class="cred-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        <h4 class="cred-feature-title">Premium Website Design</h4>
+                        <p class="cred-feature-desc">Visually stunning web assets that establish authority.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photography Showcase Gallery -->
+    <section class="section showcase section-padding relative-section" id="showcase">
+        <div class="container fade-up">
+            <h5 class="tech-accent">05. FEATURED ARCHITECTURE</h5>
+            <h2 style="margin-bottom: 3rem;">The Standard of <br><span class="italic-serif">Luxury</span></h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item glass-panel">
+                    <img src="hq_gallery1.jpg" alt="Luxury Modern Interior Design">
+                </div>
+                <div class="gallery-item glass-panel">
+                    <img src="hq_gallery2.jpg" alt="Premium Luxury Villa with Pool">
+                </div>
+                <div class="gallery-item glass-panel gallery-span-2">
+                    <img src="hq_gallery3.jpg" alt="Elegant Penthouse Living Space">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta section-padding relative-section" id="contact">
+        <div class="bg-image-layer" style="background-image: url('hq_bg1.jpg');"></div>
+        <div class="container relative-z fade-up">
+            <div class="cta-card glass-panel-heavy">
+                <div class="cta-content">
+                    <h2>Ready to Generate More<br><span class="italic-serif">Real Estate Leads?</span></h2>
+                    <p>Partner with a digital studio dedicated to building intelligent systems that turn online visitors into serious property inquiries.</p>
+                    <a href="mailto:DanandMichaels@gmail.com" class="btn btn-primary btn-large">Get Your Free Lead Audit <span class="arrow">→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative-section" style="background: transparent; border-top: 1px solid rgba(255,255,255,0.05); overflow: hidden;">
+        <div class="container footer-content relative-z">
+            <div class="footer-brand">
+                <img src="logo.png" alt="Dan & Michaels Logo" class="footer-logo">
+                <p class="location">Nairobi, Kenya</p>
+                <div class="contact-group" style="display: flex; flex-direction: column; gap: 0.25rem;">
+                    <a href="tel:+254746066884" class="contact-link">+254 746 066 884</a>
+                    <a href="tel:+254748499193" class="contact-link">+254 748 499 193</a>
+                </div>
+                <br>
+                <a href="mailto:DanandMichaels@gmail.com" class="contact-link">DanandMichaels@gmail.com</a>
+            </div>
+            
+            <div class="footer-links" style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                <a href="https://ke.linkedin.com/in/dan-michaels-co-292bbb3b6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://x.com/damicsagency" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+                <a href="https://instagram.com/damicsagency" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61573535968424" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+            
+            <div class="footer-copy">
+                &copy; 2026 Dan & Michaels.<br>
+                All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
